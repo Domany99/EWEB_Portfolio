@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-09T17:42:47.486Z",
+  "updated_at": "2026-12-10T19:20:42.440Z",
   "activities": [
+    {
+      "id": 21291447415,
+      "name": "Afternoon Weight Training",
+      "type": "WeightTraining",
+      "date": "2026-12-09T16:36:53Z",
+      "distance_km": 0,
+      "moving_time_min": 31,
+      "elevation_m": 0
+    },
     {
       "id": 21141177335,
       "name": "Morning Weight Training",
@@ -890,15 +899,6 @@
       "date": "2026-05-12T20:49:56Z",
       "distance_km": 0,
       "moving_time_min": 63,
-      "elevation_m": 0
-    },
-    {
-      "id": 18468666736,
-      "name": "Evening Weight Training",
-      "type": "WeightTraining",
-      "date": "2026-05-11T20:55:54Z",
-      "distance_km": 0,
-      "moving_time_min": 72,
       "elevation_m": 0
     }
   ]
